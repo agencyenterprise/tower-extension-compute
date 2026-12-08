@@ -8,6 +8,11 @@ meaning); every other release is a **minor**, fixes included. How to cut one:
 
 ## [Unreleased]
 
+### Fixed
+- On the Compute page, a long job title no longer runs across the Who and Where it stands columns: it wraps to two
+  lines at most within the Job column and ends in "…", the whole title still in its tooltip. A long name under Who
+  ends in "…" too.
+
 ## [1.10] - 2026-11-24
 
 ### Fixed

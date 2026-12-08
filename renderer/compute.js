@@ -145,7 +145,7 @@ const rowHtml = (/** @type {Job} */ j, /** @type {Compute} */ c) => {
   ].join('')
   return `<tr>
     <td class="n">#${j.n}</td>
-    <td><span class="label one-line" data-tip="${esc(j.label)}">${esc(j.label)}</span><code class="cmd one-line" data-tip="${esc(`${j.argv.join(' ')}\nin ${j.cwd}`)}">${esc(j.argv.join(' '))}</code>${tags ? `<div class="chips">${tags}</div>` : ''}</td>
+    <td><span class="label" data-tip="${esc(j.label)}">${esc(j.label)}</span><code class="cmd one-line" data-tip="${esc(`${j.argv.join(' ')}\nin ${j.cwd}`)}">${esc(j.argv.join(' '))}</code>${tags ? `<div class="chips">${tags}</div>` : ''}</td>
     <td class="who">${esc(j.callsign ?? (j.by === 'user' ? 'you' : j.by))}<small>${esc(j.project)}</small></td>
     <td><span class="state t-${s.tone}">${esc(s.word)}</span>${s.why ? `<span class="why">${esc(s.why)}</span>` : ''}${listed ? `<span class="listed">on your list: ${esc(j.told?.failed ?? '')}</span>` : ''}</td>
     <td class="time">${esc(timeOf(j))}${j.status === 'running' && j.hours !== undefined ? `<small>of ${esc(hoursWords(j.hours))}</small>` : ''}</td>
