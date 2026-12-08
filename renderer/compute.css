@@ -223,9 +223,10 @@ section h2 .count { color: var(--faint); font: 500 var(--fs-s)/1 var(--ui); font
 .jobs tbody tr:hover td { background: var(--hover); }
 .jobs tr:last-child td { border-bottom: 0; }
 .jobs .n { color: var(--faint); font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.jobs .label { font-weight: 600; max-width: 28em; }
-.jobs .cmd { display: block; margin-top: 1px; color: var(--faint); font: var(--fs-xs) var(--mono); max-width: 36em; }
-.jobs .who { white-space: nowrap; font-weight: 500; }
+/* The title wraps to two lines at most, then ends in an ellipsis: a block, since an inline box never clips. */
+.jobs .label { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; font-weight: 600; }
+.jobs .cmd { display: block; margin-top: 1px; color: var(--faint); font: var(--fs-xs) var(--mono); }
+.jobs .who { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 500; }
 .jobs .who small { display: block; color: var(--faint); font-weight: 400; }
 .jobs .time { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--muted); font-variant-numeric: tabular-nums; }
 .jobs .time small { display: block; color: var(--faint); font-size: var(--fs-xs); }
@@ -350,6 +351,5 @@ section h2 .glegend { margin-left: auto; display: inline-flex; align-items: cent
   .jobs td, .jobs tbody tr:hover td, .jobs tr:has(.listed) td { padding: 2px 0; border: 0; background: none; }
   .jobs tr:has(.listed) { background: color-mix(in oklab, var(--needs) 5%, var(--panel)); }
   .jobs td.n { position: absolute; left: var(--sp-xs); top: var(--sp-s); }
-  .jobs .label { max-width: none; }
   .jobs .acts { text-align: left; padding-top: var(--sp-s); }
 }
