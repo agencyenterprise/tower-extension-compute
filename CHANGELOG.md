@@ -8,6 +8,15 @@ meaning); every other release is a **minor**, fixes included. How to cut one:
 
 ## [Unreleased]
 
+## [1.12] - 2026-12-21
+
+### Added
+- Compute now has its own icon on the tower's rail, a chip, in place of the plain page.
+
+### Changed
+- Compute now needs tower 2.115 or later (it was 2.13): the rail icon is named in the page's `renderer.json`, which an
+  older tower refuses, leaving the page without its regions.
+
 ## [1.11] - 2026-12-08
 
 ### Fixed
@@ -119,7 +128,8 @@ meaning); every other release is a **minor**, fixes included. How to cut one:
   leaves outside itself.
 - Whoever queued a job is told at their prompt once it's over.
 
-[Unreleased]: https://github.com/agencyenterprise/tower-extension-compute/compare/v1.11...HEAD
+[Unreleased]: https://github.com/agencyenterprise/tower-extension-compute/compare/v1.12...HEAD
+[1.12]: https://github.com/agencyenterprise/tower-extension-compute/compare/v1.11...v1.12
 [1.11]: https://github.com/agencyenterprise/tower-extension-compute/compare/v1.10...v1.11
 [1.10]: https://github.com/agencyenterprise/tower-extension-compute/compare/v1.9...v1.10
 [1.9]: https://github.com/agencyenterprise/tower-extension-compute/compare/v1.8...v1.9
